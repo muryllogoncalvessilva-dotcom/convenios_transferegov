@@ -1,6 +1,6 @@
 # Convênios e contratos de repasse — IGARASSU/PE
 
-Fonte: dados abertos do Transferegov.br (carga de **15/12/2026 06:31:47**), gerado em 2026-12-16. 63 instrumento(s). Sem IA: só leitura, junção e regras.
+Fonte: dados abertos do Transferegov.br (carga de **16/12/2026 06:32:18**), gerado em 2026-12-16. 63 instrumento(s). Sem IA: só leitura, junção e regras.
 
 ## Alertas (8)
 
@@ -13,7 +13,7 @@ Fonte: dados abertos do Transferegov.br (carga de **15/12/2026 06:31:47**), gera
 - **VERMELHO** · 802347 · MINISTERIO DO TURISMO · fim 30/01/2027 (45 dias) · Em execução
 - **AMARELO** · 962228 · MINISTERIO DA CULTURA · fim 01/03/2027 (75 dias) · Em execução
 
-Propostas aprovadas nunca assinadas (fora dos alertas): 722593, 735724, 780196, 817709, 839722, 837303, 910284, 930584, 939464, 957048.
+Propostas aprovadas nunca assinadas (fora dos alertas): 722593, 735724, 780196, 817709, 837303, 839722, 930584, 910284, 939464, 957048.
 
 ## Todos os instrumentos
 
@@ -39,33 +39,33 @@ Propostas aprovadas nunca assinadas (fora dos alertas): 722593, 735724, 780196, 
 | 735724 | MINISTÉRIO DA CIÊNCIA, TECNO |  | 02/01/2012 | -5462 | NÃO ASSINADO | R$ 500.000,00 |  |  | 0 | 0 |  |  |
 | 780196 | MINISTERIO DA CULTURA | Cancelado | 31/08/2013 | -4855 | NÃO ASSINADO | R$ 300.000,00 |  |  | 0 | 0 |  |  |
 | 817709 | MINISTERIO DO ESPORTE |  | 01/03/2016 | -3942 | NÃO ASSINADO | R$ 800.000,00 |  | R$ 0,00 | 0 | 0 |  |  |
-| 839722 | MINISTERIO DAS CIDADES | Proposta/Plano de Trabalho Aprovado | 31/12/2019 | -2542 | NÃO ASSINADO | R$ 975.336,40 |  | R$ 0,00 | 0 | 0 |  |  |
 | 837303 | MINISTERIO DO TURISMO | Proposta/Plano de Trabalho Aprovado | 31/12/2019 | -2542 | NÃO ASSINADO | R$ 778.537,50 |  | R$ 0,00 | 0 | 0 |  |  |
-| 910284 | MINISTÉRIO DA AGRICULTURA E  | Proposta/Plano de Trabalho Aprovado | 31/12/2024 | -715 | NÃO ASSINADO | R$ 477.500,00 |  | R$ 0,00 | 0 | 0 |  |  |
+| 839722 | MINISTERIO DAS CIDADES | Proposta/Plano de Trabalho Aprovado | 31/12/2019 | -2542 | NÃO ASSINADO | R$ 975.336,40 |  | R$ 0,00 | 0 | 0 |  |  |
 | 930584 | MINISTERIO DO ESPORTE |  | 31/12/2024 | -715 | NÃO ASSINADO | R$ 350.000,00 |  |  | 0 | 0 |  |  |
+| 910284 | MINISTÉRIO DA AGRICULTURA E  | Proposta/Plano de Trabalho Aprovado | 31/12/2024 | -715 | NÃO ASSINADO | R$ 477.500,00 |  | R$ 0,00 | 0 | 0 |  |  |
 | 939464 | MINISTERIO DO TURISMO | Proposta/Plano de Trabalho Aprovado | 31/12/2025 | -350 | NÃO ASSINADO | R$ 1.249.036,00 |  | R$ 0,00 | 0 | 0 |  |  |
 | 957048 | MINISTERIO DA EDUCACAO | Proposta/Plano de Trabalho Aprovado | 22/04/2026 | -238 | NÃO ASSINADO | R$ 468.560,00 |  | R$ 3.689,59 | 0 | 0 |  |  |
 | 718166 | MINISTÉRIO DO DESENVOLVIMENT | Prestação de Contas Rejeitada | 31/05/2011 | -5678 | ENCERRADO | R$ 249.451,70 | 100,0% |  | 0 | 0 |  | PRESTACAO_CONTAS_REJEITADA (05/04/2019) |
 | 723744 | MINISTERIO DA JUSTICA E SEGU | Prestação de Contas em Análise | 22/05/2012 | -5321 | ENCERRADO | R$ 596.033,00 | 100,0% |  | 0 | 1 |  | PRESTACAO_CONTAS_EM_ANALISE (18/02/2020) |
 | 737382 | MINISTÉRIO DO DESENVOLVIMENT | Prestação de Contas Aprovada com Ressalvas | 27/04/2014 | -4616 | ENCERRADO | R$ 450.000,00 | 100,0% |  | 2 | 0 |  | PRESTACAO_CONTAS_APROVADA_COM_RESSALVAS (22/11/2016) |
 | 798085 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 26/10/2018 | -2973 | ENCERRADO | R$ 868.107,32 | 100,0% | R$ 0,00 | 5 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (31/05/2023) |
-| 850500 | MINISTERIO DO ESPORTE | Prestação de Contas Concluída | 26/12/2018 | -2912 | ENCERRADO | R$ 575.000,00 | 98,6% | R$ 0,00 | 1 | 0 |  | PRESTACAO_CONTAS_APROVADA (25/06/2024) |
+| 850500 | MINISTERIO DO ESPORTE | Prestação de Contas Concluída | 26/12/2018 | -2912 | ENCERRADO | R$ 575.000,00 | 98,6% | R$ 0,00 | 1 | 0 |  | PRESTACAO_CONTAS_CONCLUIDA (25/06/2024) |
 | 821414 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 29/12/2018 | -2909 | ENCERRADO | R$ 255.740,00 | 100,0% | R$ 0,00 | 0 | 0 |  | PRESTACAO_CONTAS_CONCLUIDA (31/05/2023) |
 | 826491 | MINISTERIO DAS CIDADES | Prestação de Contas em Análise | 10/11/2019 | -2593 | ENCERRADO | R$ 491.407,97 | 100,0% | R$ 0,00 | 1 | 0 |  | PRESTACAO_CONTAS_EM_ANALISE (31/05/2023) |
 | 834546 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 14/03/2020 | -2468 | ENCERRADO | R$ 344.050,00 | 80,0% | R$ 0,00 | 1 | 0 |  | PRESTACAO_CONTAS_CONCLUIDA (01/06/2023) |
-| 846477 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 245.850,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
-| 845664 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 250.078,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
-| 845581 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 736.122,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
+| 845510 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 740.350,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
 | 845653 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 245.850,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
 | 845976 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 745.104,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
-| 845510 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 740.350,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
+| 845664 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 250.078,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
+| 845581 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 736.122,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
+| 846477 | MINISTERIO DAS CIDADES | Convênio Anulado | 29/09/2020 | -2269 | ENCERRADO | R$ 245.850,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (01/06/2023) |
 | 830471 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 30/04/2021 | -2056 | ENCERRADO | R$ 245.850,00 | 100,0% | R$ 0,00 | 3 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (31/05/2023) |
-| 906685 | MINISTERIO DA JUSTICA E SEGU | Prestação de Contas Concluída | 31/03/2022 | -1721 | ENCERRADO | R$ 100.000,00 | 99,9% | R$ 0,00 | 1 | 0 |  | PRESTACAO_CONTAS_CONCLUIDA (05/11/2025) |
-| 868003 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 11/06/2022 | -1649 | ENCERRADO | R$ 222.857,14 | 20,0% | R$ 0,00 | 0 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (02/06/2023) |
+| 906685 | MINISTERIO DA JUSTICA E SEGU | Prestação de Contas Concluída | 31/03/2022 | -1721 | ENCERRADO | R$ 100.000,00 | 99,9% | R$ 0,00 | 1 | 0 |  | PRESTACAO_CONTAS_APROVADA (05/11/2025) |
 | 868496 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 11/06/2022 | -1649 | ENCERRADO | R$ 518.079,05 | 54,0% | R$ 0,00 | 1 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (02/06/2023) |
-| 802348 | MINISTERIO DO TURISMO | Prestação de Contas Concluída | 30/06/2022 | -1630 | ENCERRADO | R$ 990.629,93 | 100,0% | R$ 0,00 | 8 | 2 |  | PRESTACAO_CONTAS_CONCLUIDA (25/07/2022) |
+| 868003 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 11/06/2022 | -1649 | ENCERRADO | R$ 222.857,14 | 20,0% | R$ 0,00 | 0 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (02/06/2023) |
 | 784198 | MINISTERIO DO TURISMO | Prestação de Contas Concluída | 30/06/2022 | -1630 | ENCERRADO | R$ 585.000,00 | 100,0% | R$ 0,00 | 11 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (08/09/2022) |
 | 805857 | MINISTERIO DO TURISMO | Prestação de Contas Concluída | 30/06/2022 | -1630 | ENCERRADO | R$ 1.950.000,00 | 52,2% | R$ 0,00 | 7 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (25/10/2022) |
+| 802348 | MINISTERIO DO TURISMO | Prestação de Contas Concluída | 30/06/2022 | -1630 | ENCERRADO | R$ 990.629,93 | 100,0% | R$ 0,00 | 8 | 2 |  | PRESTACAO_CONTAS_CONCLUIDA (25/07/2022) |
 | 897738 | MINISTERIO DO ESPORTE | Convênio Anulado | 04/07/2022 | -1626 | ENCERRADO | R$ 1.450.000,00 |  | R$ 0,00 | 3 | 0 |  | CONVENIO_ANULADO (09/02/2023) |
 | 829102 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 28/08/2022 | -1571 | ENCERRADO | R$ 836.450,00 | 78,5% | R$ 0,00 | 7 | 1 |  | PRESTACAO_CONTAS_CONCLUIDA (01/06/2023) |
 | 884062 | MINISTÉRIO DO DESENVOLVIMENT | Convênio Anulado | 23/12/2022 | -1454 | ENCERRADO | R$ 238.750,00 |  | R$ 0,00 | 0 | 0 |  | CONVENIO_ANULADO (10/02/2022) |
@@ -78,8 +78,8 @@ Propostas aprovadas nunca assinadas (fora dos alertas): 722593, 735724, 780196, 
 | 927744 | MINISTERIO DO ESPORTE | Prestação de Contas em Análise | 01/04/2025 | -624 | ENCERRADO | R$ 100.000,00 |  | R$ 0,00 | 2 | 0 |  | PRESTACAO_CONTAS_EM_ANALISE (27/11/2026) |
 | 891467 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 30/07/2025 | -504 | ENCERRADO | R$ 955.000,00 | 100,0% | R$ 0,00 | 6 | 0 | 9 Atestada | PRESTACAO_CONTAS_CONCLUIDA (07/10/2025) |
 | 913903 | MINISTERIO DAS CIDADES | Convênio Rescindido | 27/09/2025 | -445 | ENCERRADO | R$ 481.104,00 |  | R$ 0,00 | 2 | 0 |  | CONVENIO_RESCINDIDO (08/10/2025) |
-| 952866 | MINISTÉRIO DA INTEGRAÇÃO E D | Prestação de Contas Concluída | 31/12/2025 | -350 | ENCERRADO | R$ 800.000,00 | 94,7% | R$ 0,00 | 0 | 0 |  | PRESTACAO_CONTAS_CONCLUIDA (31/03/2025) |
 | 891768 | MINISTERIO DAS CIDADES | Prestação de Contas Concluída | 31/12/2025 | -350 | ENCERRADO | R$ 477.500,00 | 100,0% | R$ 0,00 | 4 | 0 | 8 Aceita | PRESTACAO_CONTAS_CONCLUIDA (20/05/2026) |
+| 952866 | MINISTÉRIO DA INTEGRAÇÃO E D | Prestação de Contas Concluída | 31/12/2025 | -350 | ENCERRADO | R$ 800.000,00 | 94,7% | R$ 0,00 | 0 | 0 |  | PRESTACAO_CONTAS_COMPROVADA_EM_ANALISE (31/03/2025) |
 | 955717 | MINISTERIO DA JUSTICA E SEGU | Prestação de Contas Comprovada em Análise | 10/03/2026 | -281 | ENCERRADO | R$ 770.390,71 | 85,7% | R$ 0,00 | 0 | 0 |  | PRESTACAO_CONTAS_COMPROVADA_EM_ANALISE (10/02/2026) |
 | 962675 | MINISTERIO DA EDUCACAO | Prestação de Contas Concluída | 27/06/2028 | 559 | ENCERRADO | R$ 3.135.514,72 | 15,1% | R$ 0,00 | 2 | 0 |  | PRESTACAO_CONTAS_CONCLUIDA (21/07/2026) |
 
