@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-22T19:59:13+00:00",
- "data_carga": "22/12/2026 06:33:30",
+ "gerado_em": "2026-12-23T19:40:45+00:00",
+ "data_carga": "23/12/2026 06:32:13",
  "cod_munic_ibge": "2606804",
  "municipio_nome": "IGARASSU",
  "uf": "PE",
@@ -9,7 +9,7 @@
  "tabelas": {
   "proposta": 193,
   "convenio": 63,
-  "historico_situacao": 1410,
+  "historico_situacao": 1411,
   "termo_aditivo": 153,
   "prorroga_oficio": 26,
   "desbloqueio_cr": 298,
